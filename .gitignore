@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Virtual env
+venv/
+.env
+
+# Data / embeddings (large, not needed on repo)
+backend/data/
+backend/embeddings/
+# embeddings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
