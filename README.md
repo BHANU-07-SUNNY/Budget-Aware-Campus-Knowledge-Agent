@@ -47,3 +47,6 @@ frontend/index.html
 
 * Add your API key in `.env`
 * Do not upload `.env` file
+## To run directly
+https://budget-aware-campus-knowledge-agent-1.onrender.com/
+
